@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\AppController;
 use Illuminate\Support\Facades\Route;
 use Inertia\Inertia;
 use Laravel\Fortify\Features;
@@ -13,5 +14,9 @@ Route::get('/laravel', function () {
 Route::get('/laravel-dashboard', function () {
     return Inertia::render('dashboard');
 })->middleware(['auth', 'verified'])->name('laravelDashboard');
+
+Route::controller(AppController::class)->group(function () {
+    Route::get('/', 'index')->name('home');
+});
 
 require __DIR__.'/settings.php';
