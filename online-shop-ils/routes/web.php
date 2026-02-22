@@ -17,6 +17,11 @@ Route::get('/laravel-dashboard', function () {
 
 Route::controller(AppController::class)->group(function () {
     Route::get('/', 'index')->name('home');
+    Route::get('/store/cyclist-clothings', 'cyclistClothings')->name('cyclist-clothings');
 });
+
+Route::get('/about', function () {
+    return Inertia::render('About');
+})->name('about');
 
 require __DIR__.'/settings.php';

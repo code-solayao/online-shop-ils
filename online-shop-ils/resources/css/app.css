@@ -144,6 +144,6 @@
 
 @layer components {
     .btn-home {
-        @apply bg-red-600 text-white font-medium rounded-[8px] w-[12%] py-3.75 text-center text-[16px] cursor-pointer hover:bg-red-500;
+        @apply bg-red-600 text-white font-medium rounded-[8px] w-60 py-3.75 text-center text-[16px] cursor-pointer hover:bg-red-500;
     }
 }
