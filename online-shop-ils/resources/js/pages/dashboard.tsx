@@ -2,12 +2,12 @@ import { Head } from '@inertiajs/react';
 import { PlaceholderPattern } from '@/components/ui/placeholder-pattern';
 import AppLayout from '@/layouts/app-layout';
 import type { BreadcrumbItem } from '@/types';
-import { laravelDashboard } from '@/routes';
+import { laravel_dashboard } from '@/routes';
 
 const breadcrumbs: BreadcrumbItem[] = [
     {
         title: 'Dashboard',
-        href: laravelDashboard().url,
+        href: laravel_dashboard().url,
     },
 ];
 

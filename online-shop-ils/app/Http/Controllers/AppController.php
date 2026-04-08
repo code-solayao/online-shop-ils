@@ -13,12 +13,8 @@ class AppController extends Controller
         return inertia('index');
     }
 
-    public function cyclistClothings() 
+    public function cyclist_clothings() 
     {
         return inertia('store/cyclist-clothings');
-    }
-
-    public function about() {
-        return Inertia::render('About');
     }
 }

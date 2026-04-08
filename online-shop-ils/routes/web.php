@@ -13,15 +13,11 @@ Route::get('/laravel', function () {
 
 Route::get('/laravel-dashboard', function () {
     return Inertia::render('dashboard');
-})->middleware(['auth', 'verified'])->name('laravelDashboard');
+})->middleware(['auth', 'verified'])->name('laravel_dashboard');
 
 Route::controller(AppController::class)->group(function () {
     Route::get('/', 'index')->name('home');
-    Route::get('/store/cyclist-clothings', 'cyclistClothings')->name('cyclist-clothings');
+    Route::get('/store/cyclist-clothings', 'cyclist_clothings')->name('cyclist_clothings');
 });
-
-Route::get('/about', function () {
-    return Inertia::render('About');
-})->name('about');
 
 require __DIR__.'/settings.php';
