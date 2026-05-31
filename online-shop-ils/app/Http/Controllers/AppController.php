@@ -13,7 +13,7 @@ class AppController extends Controller
         return inertia('index');
     }
 
-    public function cyclist_clothings() 
+    public function cyclistClothings() 
     {
         return inertia('store/cyclist-clothings');
     }

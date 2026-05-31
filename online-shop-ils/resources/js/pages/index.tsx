@@ -1,5 +1,5 @@
 import { Link } from '@inertiajs/react';
-import { cyclist_clothings } from '@/routes';
+import { cyclistClothings } from '@/routes';
 
 export default function Index() {
     return (
@@ -8,7 +8,7 @@ export default function Index() {
             <div className="absolute z-10 flex flex-col items-center my-12 space-y-12">
                 <img src="/images/logo.png" alt="Mad Bikes logo" className="w-90 rounded-lg sm:w-142.5 sm:h-45 sm:rounded-[30px]" />
                 <div className="flex flex-col items-center space-y-5">
-                    <Link href={cyclist_clothings()}>
+                    <Link href={cyclistClothings()}>
                         <button className="btn-home">Visit Store</button>
                     </Link>
                     <button className="btn-home">About Us</button>
